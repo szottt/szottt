@@ -28,7 +28,7 @@ And yes, Linux is still one of my favorite topics. 🐧
 | Project | What it does | Status |
 | --- | --- | --- |
 | 🤖 [Claude Code Agents Kit](https://github.com/szottt/agentes-claude-kit) | 35 specialized agents in nine teams covering design, UX, security, engineering, QA and more. | Open source |
-| ⚡ **Zotiva Tecnologia** | I'm developing industry-specific business management tools to make technology simpler for small businesses. | In development |
+| ⚡ **[Zotiva Tecnologia](https://www.instagram.com/zotiva.tecnologia/)** | I'm developing industry-specific business management tools to make technology simpler for small businesses. | In development |
 | 🏋️ **[Base de Treino](https://www.instagram.com/basedetreinoapp/)** | I'm the creator and developer of a mobile-focused workout-tracking app for trainees and personal trainers. | Pilot |
 
 Some of my product repositories are private, but I share selected tools and experiments here.
