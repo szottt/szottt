@@ -1,51 +1,100 @@
-# Igor Szot 
+<h1 align="center">Igor Szot 🧙‍♂️</h1>
 
-<a href="https://github.com/szottt/github-readme-stats">
-  <img height=200 align="center" src="https://github-readme-stats.vercel.app/api?username=szottt&rank_icon=github&show_icons=true&theme=dark" />
-</a>
-<a href="https://github.com/szottt/convoychat">
-  <img height=200 align="center" src="https://github-readme-stats.vercel.app/api/top-langs?username=szottt&layout=compact&langs_count=8&card_width=320&theme=dark" />
-</a>
+<h3 align="center">Data Wizard • Software Builder • AI Agent Explorer</h3>
 
-## 
+<p align="center">
+  <b>Data Engineering · Cloud · Automation · AI-assisted Development</b>
+</p>
 
-<div style="display: inline_block">
-    <img align="center" alt="Igor-py" height="30" width="40" src="https://devicon-website.vercel.app/api/python/original.svg"></img>
-    <img align="center" alt="Igor-aws" height="30" width="40" src="https://img.icons8.com/nolan/64/amazon-web-services.png" alt="amazon-web-services"></img>
-	<img align="center" alt="Igor-linux" height="30" width="40" src="https://devicon-website.vercel.app/api/linux/original.svg"></img>
-    <img align="center" alt="Igor-Hadoop" height="30" width="40" src="https://img.icons8.com/color/48/hadoop-distributed-file-system.png"></img>
-    <img align="center" alt="Igor-sql" height="30" width="40" src="https://img.icons8.com/nolan/64/sql.png"></img>
-    <img align="center" alt="Igor-terraform" height="30" width="40" src="https://img.icons8.com/color/48/terraform.png"></img>
-</div>
+<p align="center">
+  <a href="https://www.linkedin.com/in/igorszot/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://www.instagram.com/sztao.py/"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
+  <a href="https://twitter.com/sztao_"><img src="https://img.shields.io/badge/X-171717?style=for-the-badge&logo=x&logoColor=white" alt="X" /></a>
+</p>
 
-## 🧐 About
+---
 
-Igor, the Data Wizard ‍
-Hey everyone!   I'm Igor, the guy who makes the magic happen with data.  I'm a developer with a passion for ETL and Big Data. You know that process of taking a bunch of scattered information, cleaning it all up, and turning it into pure gold – valuable insights?  Yeah, that's my jam! ✨
+## 🧙‍♂️ Hey, I'm Igor!
 
-Bring it on, I can handle it: SSIS, SSAS, SQL Server Databases, Hadoop, AWS, and GCP.  Honestly, I'm a beast when it comes to everything ETL and Big Data, including AWS Airflow, AWS DataPipeline, EC2, Linux, PySpark, Python, GCP DataFlow, and Data Fusion.  Oh, and I'm also well-versed in cloud stuff like AWS Cloud, Impala/Hive (Cloudera), and even agile methodologies like Scrum.
+Once a Data Wizard, always a Data Wizard.
 
-But it's not just about the technical skills, I'm big on teamwork too.  I'm proactive, agile, and of course, passionate about technology.  For me, a challenge is just another cool project, you know?  I'm always looking to learn and grow in the field.
+I'm a developer with a background in data engineering, ETL, big data and cloud infrastructure. I enjoy turning messy problems into useful software, and lately I've been taking that mindset beyond data pipelines.
 
-<img src="https://media2.giphy.com/media/LmNwrBhejkK9EFP504/200.gif" width="200px">
+Today, I'm building my own products, exploring multi-agent AI workflows and figuring out how to make development faster without sacrificing quality, security or the human decisions behind it.
 
-## ⚡ Technologies
+And yes, Linux is still one of my favorite topics. 🐧
 
-- Programmer in **Python**
-- Relational Database e NoSql **SqlServer, Mysql, MongoDb**
-- DevOps **Vagrant, TerraForm, Docker**
-- Cloud **AWS - GoogleCloud**
-- I loved **Airflow**
-- Linux **Existe melhor tema do que este para saber e falar? 😄**
+## 🚀 What I'm building
 
-## 📫 My contacts
+| Project | What it does | Status |
+| --- | --- | --- |
+| 🤖 [Claude Code Agents Kit](https://github.com/szottt/agentes-claude-kit) | 35 specialized agents in nine teams covering design, UX, security, engineering, QA and more. | Open source |
+| ⚡ **Zotiva Tecnologia** | Industry-specific business management tools focused on making technology simpler for small businesses. | In development |
+| 🏋️ **Base de Treino** | A mobile-focused app for tracking workouts and connecting trainees with personal trainers. | Pilot |
 
-<div style="display: inline_block">
-  <a href="https://www.linkedin.com/in/igorszot/"><img width="48" height="48" src="https://img.icons8.com/color/48/linkedin.png" alt="linkedin"/></a>
-  <a href="https://www.instagram.com/sztao.py/"><img width="48" height="48" src="https://img.icons8.com/color/48/instagram-new--v1.png" alt="instagram-new--v1" alt="Instagram"></a>
-  <a href="https://twitter.com/sztao_"><img width="48" height="43" src="https://img.icons8.com/ios-filled/50/x.png" alt="x"/></a>
-</div>
+Some of my product repositories are private, but I share selected tools and experiments here.
 
-##
-![snake gif](https://github.com/szottt/szottt/blob/output/github-contribution-grid-snake.gif)
+## 🤖 AI-assisted software engineering
 
+I use Claude Code, ChatGPT and Gemini to explore different ways of building software with AI. My focus is on designing the workflow, assigning clear responsibilities to agents and validating what they produce.
+
+```mermaid
+flowchart TD
+    A["Idea & requirements"] --> B["Architecture & planning"]
+    B --> C["Specialized AI reviews"]
+    C --> D["Implementation"]
+    D --> E["Tests, security & UX validation"]
+    E --> F{"Human approval"}
+    F -->|Approved| G["Release"]
+    F -->|Needs changes| D
+```
+
+- Specialized agents review; a designated implementation agent makes the changes.
+- Automated and manual tests provide evidence before release.
+- I select models according to reasoning needs, task complexity and token cost.
+- The final technical and product decisions are mine.
+
+## ⚡ My toolbox
+
+<p>
+  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/Apache%20Spark-E25A1C?style=flat-square&logo=apachespark&logoColor=white" alt="Spark" />
+  <img src="https://img.shields.io/badge/Airflow-017CEE?style=flat-square&logo=apacheairflow&logoColor=white" alt="Airflow" />
+  <img src="https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonwebservices&logoColor=white" alt="AWS" />
+  <img src="https://img.shields.io/badge/Google%20Cloud-4285F4?style=flat-square&logo=googlecloud&logoColor=white" alt="Google Cloud" />
+  <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker" />
+  <img src="https://img.shields.io/badge/Terraform-844FBA?style=flat-square&logo=terraform&logoColor=white" alt="Terraform" />
+  <img src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black" alt="Linux" />
+</p>
+
+| Area | Tools and experience |
+| --- | --- |
+| Data engineering | Python, PySpark, SQL, Airflow, Hadoop, Hive, Impala, SSIS, SSAS |
+| Cloud & DevOps | AWS, Google Cloud, Terraform, Docker, Vagrant, Linux |
+| Databases | SQL Server, PostgreSQL, MySQL, MongoDB |
+| Software development | Git, GitHub, APIs, Node.js, automated testing |
+| AI workflows | Claude Code, ChatGPT, Gemini, prompt engineering, multi-agent orchestration |
+
+## 📂 Selected public repositories
+
+- 🤖 [**agentes-claude-kit**](https://github.com/szottt/agentes-claude-kit) — reusable AI specialists for software projects.
+- ☁️ [**aws-terraform**](https://github.com/szottt/aws-terraform) — AWS infrastructure as code.
+- 🐍 [**lambda-python-api**](https://github.com/szottt/lambda-python-api) — serverless APIs with Python and AWS.
+
+<details>
+<summary>📊 GitHub stats</summary>
+
+<p align="center">
+  <img width="46%" src="https://github-readme-stats.vercel.app/api?username=szottt&show_icons=true&theme=dark&hide_border=true" alt="GitHub statistics" />
+  <img width="46%" src="https://github-readme-stats.vercel.app/api/top-langs?username=szottt&layout=compact&theme=dark&hide_border=true" alt="Most used repository languages" />
+</p>
+
+</details>
+
+<p align="center">
+  <img src="https://github.com/szottt/szottt/blob/output/github-contribution-grid-snake.gif" alt="GitHub contribution snake" />
+</p>
+
+<p align="center">
+  <i>Always learning. Usually building something. Occasionally fighting YAML.</i>
+</p>
