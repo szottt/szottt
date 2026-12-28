@@ -1,4 +1,4 @@
-<h1 align="center">Igor Szot 🧙‍♂️</h1>
+<h1 align="center">Igor Szot </h1>
 
 <h3 align="center">Data Wizard • Data Engineer • Software Builder</h3>
 
