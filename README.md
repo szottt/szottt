@@ -1,6 +1,6 @@
 <h1 align="center">Igor Szot 🧙‍♂️</h1>
 
-<h3 align="center">Data Wizard • Software Builder • AI Agent Explorer</h3>
+<h3 align="center">Data Wizard • Data Engineer • Software Builder</h3>
 
 <p align="center">
   <b>Data Engineering · Cloud · Automation · AI-assisted Development</b>
@@ -8,7 +8,6 @@
 
 <p align="center">
   <a href="https://www.linkedin.com/in/igorszot/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="https://www.instagram.com/sztao.py/"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
   <a href="https://twitter.com/sztao_"><img src="https://img.shields.io/badge/X-171717?style=for-the-badge&logo=x&logoColor=white" alt="X" /></a>
 </p>
 
@@ -18,7 +17,7 @@
 
 Once a Data Wizard, always a Data Wizard.
 
-I'm a developer with a background in data engineering, ETL, big data and cloud infrastructure. I enjoy turning messy problems into useful software, and lately I've been taking that mindset beyond data pipelines.
+I'm a Data Engineer at Zup Innovation, with experience in data pipelines, cloud architecture, ETL, automation and large-scale data processing. I enjoy turning messy problems into useful software, and lately I've been taking that mindset beyond data pipelines.
 
 Today, I'm building my own products, exploring multi-agent AI workflows and figuring out how to make development faster without sacrificing quality, security or the human decisions behind it.
 
@@ -29,8 +28,8 @@ And yes, Linux is still one of my favorite topics. 🐧
 | Project | What it does | Status |
 | --- | --- | --- |
 | 🤖 [Claude Code Agents Kit](https://github.com/szottt/agentes-claude-kit) | 35 specialized agents in nine teams covering design, UX, security, engineering, QA and more. | Open source |
-| ⚡ **Zotiva Tecnologia** | Industry-specific business management tools focused on making technology simpler for small businesses. | In development |
-| 🏋️ **Base de Treino** | A mobile-focused app for tracking workouts and connecting trainees with personal trainers. | Pilot |
+| ⚡ **Zotiva Tecnologia** | I'm developing industry-specific business management tools to make technology simpler for small businesses. | In development |
+| 🏋️ **[Base de Treino](https://www.instagram.com/basedetreinoapp/)** | I'm the creator and developer of a mobile-focused workout-tracking app for trainees and personal trainers. | Pilot |
 
 Some of my product repositories are private, but I share selected tools and experiments here.
 
